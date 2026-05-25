@@ -1,0 +1,79 @@
+*{
+    font-family: "JetBrains Mono Nerd Font";
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.wallpaper-grid-container{
+    border: solid 2px #cba6f7;
+}
+
+.edit-button,
+.back-button,
+.close-button {
+    background: transparent;
+    border: none;
+    color: #ffffff;
+}
+
+.close-button{
+    color: #f48ba8;
+}
+
+.edit-button{
+    color: #89b4fa;
+}
+
+.back-button{
+    color: #a6e3a1;
+}
+
+.wallpaper-image {
+    border-radius: 0;
+    padding: 0;
+}
+
+.wallpaper-button {
+    padding: 0;
+    margin: 0;
+    border: none;
+    background: transparent;
+}
+
+.wallpaper-row{
+    padding: 0;
+    margin: 0;
+}
+
+.flavour-button{
+    min-width: 50px;
+    min-height: 50px;
+}
+
+.flavour-button.flavour-mauve{
+    background-color: #cba6f7;
+}
+
+.flavour-button.flavour-lavender{
+    background-color: #b4befe;
+}
+
+.flavour-button.flavour-flamingo{
+    background-color: #f2cdcd;
+}
+
+.flavour-button.flavour-teal{
+    background-color: #94e2d5;
+}
+
+.flavour-button.flavour-pink{
+    background-color: #f5c2e7;
+}
+
+.flavour-button.flavour-sky{
+    background-color: #89dceb;
+}
+
+.flavour-button.flavour-maroon{
+    background-color: #eba0ac;
+}

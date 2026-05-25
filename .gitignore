@@ -1,0 +1,17 @@
+# Cache and generated files
+__pycache__/
+*.pyc
+.cache/
+
+# Large binary assets (download separately)
+*.six
+*.sixel
+
+# Editor swap files
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
